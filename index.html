@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PRESTO | Премиальные авторские торты на заказ в Минске</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Кондитерское искусство Натали. Создаем эксклюзивные свадебные, детские и праздничные торты ручной работы из 100% натуральных ингредиентов с доставкой по Минску.">
+    <meta name="keywords" content="торты на заказ Минск, свадебный торт, авторские десерты, натуральные торты, премиум кондитерская, Натали">
+    <meta name="author" content="PRESTO Bakery">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://tortipresto.by/">
+    <meta property="og:title" content="PRESTO | Премиальные авторские торты">
+    <meta property="og:description" content="Эксклюзивные торты ручной работы для особых событий.">
+    <meta property="og:image" content="https://tortipresto.by/og-image.jpg">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://tortipresto.by/">
+    <meta property="twitter:title" content="PRESTO | Премиальные авторские торты">
+    <meta property="twitter:description" content="Эксклюзивные торты ручной работы для особых событий.">
+    
+    <!-- Preconnect & Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+    <!-- Schema.org (JSON-LD) for Local Business & FAQ -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Bakery",
+          "@id": "https://tortipresto.by/#organization",
+          "name": "PRESTO Bakery",
+          "url": "https://tortipresto.by/",
+          "telephone": "+375291234567",
+          "priceRange": "$$$",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "ул. Революционная, 12",
+            "addressLocality": "Минск",
+            "addressCountry": "BY"
+          },
+          "openingHoursSpecification": {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+            "opens": "10:00",
+            "closes": "20:00"
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "За сколько дней нужно бронировать дату?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Рекомендуется оформлять заказ за 7–14 дней до планируемой даты события."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Можно ли сделать торт по моему референсу?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Да, мы принимаем референсы любой сложности и адаптируем их под наш авторский стиль."
+              }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
+
+    <style>
+       
+    </style>
+</head>
+<body>
+
+    <!-- ПРЕЛОАДЕР -->
+    <div class="preloader js-preloader">
+        <div class="preloader__logo">PRESTO</div>
+        <div class="preloader__bar"><div class="preloader__progress"></div></div>
+    </div>
+
+    <!-- ИНТЕРАКТИВНЫЙ КУРСОР -->
+    <div class="custom-cursor js-custom-cursor" aria-hidden="true"></div>
+
+    <!-- ПАРАЛЛАКС ДЕКОР -->
+    <div class="parallax-decor parallax-decor--leaf-1 js-parallax" data-speed="1.5" aria-hidden="true"></div>
+    <div class="parallax-decor parallax-decor--leaf-2 js-parallax" data-speed="-2" aria-hidden="true"></div>
+     <span class="parallax-decor parallax-decor--sparkle parallax-decor--sparkle-1 js-parallax" data-speed="0.8" aria-hidden="true">✦</span>
+    <span class="parallax-decor parallax-decor--sparkle parallax-decor--sparkle-2 js-parallax" data-speed="-1" aria-hidden="true">✦</span>
+
+    <!-- HEADER -->
+    <header class="header js-header">
+        <div class="container header__inner">
+            <a href="#" class="logo js-hover-target" aria-label="PRESTO - На главную">
+                PRESTO
+                <span class="logo__subtitle">Торты на заказ</span>
+            </a>
+            
+            <nav class="nav" aria-label="Главная навигация">
+                <ul class="nav__list">
+                    <li><a href="#hero" class="nav__link js-hover-target">Главная</a></li>
+                    <li><a href="#about" class="nav__link js-hover-target">О нас</a></li>
+                    <li><a href="#products" class="nav__link js-hover-target">Галерея</a></li>
+                    <li><a href="#features" class="nav__link js-hover-target">Услуги</a></li>
+                    <li><a href="#contact" class="nav__link js-hover-target">Контакты</a></li>
+                </ul>
+            </nav>
+
+            <button class="burger-btn js-burger-btn js-hover-target" aria-label="Открыть мобильное меню" aria-expanded="false">
+                <span class="burger-btn__line"></span>
+                <span class="burger-btn__line"></span>
+                <span class="burger-btn__line"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- MOBILE MENU -->
+    <div class="mobile-menu js-mobile-menu" aria-hidden="true">
+        <nav class="mobile-menu__nav">
+            <a href="#hero" class="mobile-menu__link js-mobile-link">Главная</a>
+            <a href="#about" class="mobile-menu__link js-mobile-link">О нас</a>
+            <a href="#products" class="mobile-menu__link js-mobile-link">Галерея</a>
+            <a href="#features" class="mobile-menu__link js-mobile-link">Услуги</a>
+            <a href="#contact" class="mobile-menu__link js-mobile-link">Контакты</a>
+        </nav>
+    </div>
+
+    <main class="main">
+        <!-- HERO SECTION -->
+        <section id="hero" class="hero">
+            <div class="hero__grid-overlay"></div>
+            <div class="hero__bg-glow"></div>
+            
+            <div class="container hero__container">
+                <div class="hero__content fade-in">
+                    <div class="hero__badge-top">
+                        <span>✦ Эксклюзивное кондитерское искусство</span>
+                    </div>
+                    
+                    <h1 class="hero__title">
+                        Не просто торты,<br>а вкусная 
+                        <span class="hero__title-italic js-hover-target">сказка</span>
+                    </h1>
+                    
+                    <p class="hero__text">
+                        Создаем концептуальные кондитерские шедевры, которые гармонично дополнят атмосферу вашего важного события.
+                    </p>
+                    
+                    <div class="btn-group">
+                        <button class="btn js-magnetic js-hover-target" onclick="document.getElementById('contact').scrollIntoView()" aria-label="Перейти к форме заказа">Заказать шедевр</button>
+                        <button class="btn btn--secondary js-magnetic js-hover-target" onclick="document.getElementById('products').scrollIntoView()" aria-label="Смотреть галерею">Галерея</button>
+                    </div>
+                </div>
+                
+                <div class="hero__image-col fade-in">
+                    <div class="badge-circle js-hover-target" aria-hidden="true">
+                        <svg viewBox="0 0 100 100" width="100%" height="100%">
+                            <path id="circlePath" d="M 50, 50 m -37, 0 a 37,37 0 1,1 74,0 a 37,37 0 1,1 -74,0" fill="transparent" />
+                            <text font-family="Montserrat" font-size="7.5" font-weight="600" fill="#2c2523" letter-spacing="2">
+                                <textPath href="#circlePath">
+                                    • NATURAL INGREDIENTS • MADE WITH LOVE •
+                                </textPath>
+                            </text>
+                        </svg>
+                    </div>
+
+                    <div class="hero__widget js-hover-target">
+                        <div class="hero__widget-icon" aria-hidden="true">🍰</div>
+                        <div>
+                            <div class="hero__widget-title">Торт этой недели</div>
+                            <div class="hero__widget-name">Фисташковый мусс с малиной</div>
+                        </div>
+                    </div>
+
+                    <div class="hero__image-border-glow"></div>
+                    
+                    <div class="hero__image-portal">
+                        <div class="img-placeholder">
+                           <img src="images/img1.jpg" alt="" class="heroimg">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="scroll-indicator" aria-hidden="true">
+                <span class="scroll-indicator__text">Листайте вниз</span>
+                <div class="scroll-indicator__line"></div>
+            </div>
+        </section>
+
+        <!-- БЕГУЩАЯ СТРОКА (MARQUEE) -->
+        <div class="marquee" aria-hidden="true">
+            <div class="marquee__inner">
+                <div class="marquee__item">Натуральные ингредиенты</div>
+                <div class="marquee__item">Ручная работа</div>
+                <div class="marquee__item">Эксклюзивный дизайн</div>
+                <div class="marquee__item">Безупречный вкус</div>
+                <div class="marquee__item">Натуральные ингредиенты</div>
+                <div class="marquee__item">Ручная работа</div>
+                <div class="marquee__item">Эксклюзивный дизайн</div>
+                <div class="marquee__item">Безупречный вкус</div>
+            </div>
+        </div>
+
+        <!-- ABOUT SECTION -->
+        <section id="about" class="section about">
+            <div class="container about__container fade-in">
+                <div class="about__image-col js-tilt">
+                    <div class="about__img-wrapper">
+                        <img src="images/img2.jpg" alt="" class="img2">
+                    </div>
+                </div>
+                <article class="about__content">
+                    <span class="section-subtitle" style="text-align: left;">Основатель бренда</span>
+                    <h2 class="about__title">Мастер идей</h2>
+                    <p class="about__text">Рада приветствовать вас. Меня зовут Натали, и я убеждена, что десерт — это кульминация любого торжества, которая должна вызывать восторг.</p>
+                    <p class="about__text">Каждый торт проектируется индивидуально, словно архитектурный объект. Мы не используем готовые смеси и красители низкого качества. Только отборные ягоды, фермерские сливки высокой жирности и бельгийский шоколад премиальных марок (Callebaut, Cacao Barry).</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- PRODUCTS SECTION -->
+        <section id="products" class="section products">
+            <div class="container">
+                <span class="section-subtitle">Портфолио работ</span>
+                <h2 class="section-title fade-in">Сладкие шедевры</h2>
+                
+                <div class="products__grid">
+                    <a href="#contact" class="products__item card js-tilt fade-in" aria-label="Заказать торт Floral Wedding">
+                        <div class="card__img-wrapper js-hover-target">
+                            <span class="card__badge">Свадебный</span>
+                            <div class="img-placeholder"><img src="images/img3.jpg" alt="" class="prodimg"></div>
+                        </div>
+                        <h3 class="card__title">Floral Wedding</h3>
+                        <p class="card__desc">Свадебный многоярусный торт с утонченным цветочным декором из сахарной мастики.</p>
+                    </a>
+
+                    <a href="#contact" class="products__item card js-tilt fade-in" aria-label="Заказать торт Bear Birthday">
+                        <div class="card__img-wrapper js-hover-target">
+                            <span class="card__badge">Детский</span>
+                            <div class="img-placeholder"><img src="images/img4.jpg" alt="" class="prodimg"></div>
+                        </div>
+                        <h3 class="card__title">Bear Birthday</h3>
+                        <p class="card__desc">Детский праздничный торт с детализированной съедобной шоколадной фигуркой медвежонка.</p>
+                    </a>
+
+                    <a href="#contact" class="products__item card js-tilt fade-in" aria-label="Заказать торт Minimalist Chocolate">
+                        <div class="card__img-wrapper js-hover-target">
+                            <span class="card__badge">Минимум</span>
+                            <div class="img-placeholder"><img src="images/img5.jpg" alt="" class="prodimg"></div>
+                        </div>
+                        <h3 class="card__title">Minimalist Chocolate</h3>
+                        <p class="card__desc">Стильный шоколадный торт в стиле минимализм с фактурным велюровым покрытием.</p>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- FEATURES SECTION -->
+        <section id="features" class="section features">
+            <div class="container">
+                <span class="section-subtitle">Наши приоритеты</span>
+                <h2 class="section-title fade-in" style="font-size: 3rem;display: flex; text-align: center; justify-content: center;">Безупречность в деталях</h2>
+                
+                <div class="features__grid">
+                    <article class="feature fade-in js-tilt" >
+                        <div class="feature__icon-wrapper" aria-hidden="true">
+                            <div class="img-placeholder" style="border:none; background-color: transparent; min-height: 3rem; border-radius: 10rem;"><img src="images/img6.jpg" alt="" class="prodimg"></div>
+                        </div>
+                        <h3 class="feature__title">100% Натурально</h3>
+                        <p class="feature__text">Полностью исключаем растительные жиры, химические консерванты и дешевые суррогаты вкуса. Только чистый состав.</p>
+                    </article>
+
+                    <article class="feature fade-in js-tilt" >
+                        <div class="feature__icon-wrapper" aria-hidden="true">
+                            <div class="img-placeholder" style="border:none; background-color: transparent; min-height: 3rem; border-radius: 10rem;"><img src="images/img7.jpg" alt="" class="prodimg"></div>
+                        </div>
+                        <h3 class="feature__title">Индивидуальный дизайн</h3>
+                        <p class="feature__text">Отрисовываем эскиз торта с учетом концепции вашего праздника, стилистики платья и интерьера площадки.</p>
+                    </article>
+
+                    <article class="feature fade-in js-tilt">
+                        <div class="feature__icon-wrapper" aria-hidden="true">
+                            <div class="img-placeholder" style="border:none; background-color: transparent; min-height: 3rem;border-radius: 10rem;"><img src="images/img8.jpg" alt="" class="prodimg"></div>
+                        </div>
+                        <h3 class="feature__title">Бережная доставка</h3>
+                        <p class="feature__text">Контролируем доставку в специализированном холодильном боксе прямо до дверей вашего банкетного зала.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- INSTAGRAM FEED SECTION (NEW) -->
+        <section class="instagram fade-in">
+            <div class="container">
+                <div class="instagram__header">
+                    <h2 class="instagram__title">Следите за нами<br>в Instagram</h2>
+                    <a href="#" class="instagram__link js-hover-target" aria-label="Перейти в инстаграм @tortipresto.by">@tortipresto.by</a>
+                </div>
+            </div>
+            <div class="instagram__grid">
+                <a href="#" class="instagram__item js-hover-target" aria-label="Пост в Instagram 1">
+                    <div class="img-placeholder" style="border:none;"><img src="images/img9.jpg" alt="" class="instimg"></div>
+                    <div class="instagram__overlay">♥</div>
+                </a>
+                <a href="#" class="instagram__item js-hover-target" aria-label="Пост в Instagram 2">
+                    <div class="img-placeholder" style="border:none;"><img src="images/img10.jpg" alt="" class="instimg"></div>
+                    <div class="instagram__overlay">♥</div>
+                </a>
+                <a href="#" class="instagram__item js-hover-target" aria-label="Пост в Instagram 3">
+                    <div class="img-placeholder" style="border:none;"><img src="images/img11.jpg" alt="" class="instimg"></div>
+                    <div class="instagram__overlay">♥</div>
+                </a>
+                <a href="#" class="instagram__item js-hover-target" aria-label="Пост в Instagram 4">
+                    <div class="img-placeholder" style="border:none;"><img src="images/img12.jpg" alt="" class="instimg"></div>
+                    <div class="instagram__overlay">♥</div>
+                </a>
+            </div>
+        </section>
+
+        <!-- FAQ СЕКЦИЯ -->
+        <section class="section faq">
+            <div class="container">
+                <span class="section-subtitle">Ответы на вопросы</span>
+                <h2 class="section-title fade-in" style="position: static;">Часто спрашивают</h2>
+                
+                <div class="faq__wrapper fade-in" itemscope itemtype="https://schema.org/FAQPage">
+                    <details class="faq__item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+                        <summary class="faq__question js-hover-target" itemprop="name">За сколько дней нужно бронировать дату?</summary>
+                        <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+                            <p class="faq__answer" itemprop="text">Рекомендуется оформлять заказ за 7–14 дней до планируемой даты события. На свадебный сезон (июнь — сентябрь) бронирование часто закрывается за месяц до мероприятия.</p>
+                        </div>
+                    </details>
+
+                    <details class="faq__item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+                        <summary class="faq__question js-hover-target" itemprop="name">Можно ли сделать торт по моему референсу?</summary>
+                        <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+                            <p class="faq__answer" itemprop="text">Да, мы принимаем референсы любой сложности. Но помните, что мы не делаем стопроцентные копии чужих работ, а адаптируем дизайн под наш почерк, сохраняя общую эстетику, цветовую гамму и детали.</p>
+                        </div>
+                    </details>
+
+                    <details class="faq__item" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+                        <summary class="faq__question js-hover-target" itemprop="name">Предоставляете ли вы дегустационные сеты?</summary>
+                        <div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+                            <p class="faq__answer" itemprop="text">Да, один раз в месяц мы собираем дегустационные сеты из 4–5 популярных начинок. Вы можете приобрести его заранее, чтобы безошибочно определиться со вкусом торта к вашему событию.</p>
+                        </div>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section id="contact" class="section contact">
+            <div class="container">
+                <div class="contact__container fade-in">
+                    <!-- Форма -->
+                    <div class="contact__col">
+                        <h2 class="contact__title">Ваш праздник начинается здесь</h2>
+                        
+                        <form class="form" action="#" method="POST" onsubmit="event.preventDefault(); alert('Спасибо за обращение! Натали свяжется с вами в течение часа.');">
+                            <div class="form__group">
+                                <input type="text" id="name" name="name" class="form__input js-hover-target" required>
+                                <label for="name" class="form__label">Имя</label>
+                            </div>
+                            
+                            <div class="form__group">
+                                <input type="tel" id="phone" name="phone" class="form__input js-hover-target" required>
+                                <label for="phone" class="form__label">Телефон</label>
+                            </div>
+
+                            <div class="form__group">
+                                <input type="date" id="date" name="date" class="form__input js-hover-target" required aria-label="Желаемая дата">
+                                <label for="date" class="form__label" style="top: -1.25rem; font-size: 0.625rem;">Желаемая Дата</label>
+                            </div>
+
+                            <div class="form__group">
+                                <textarea id="message" name="message" class="form__textarea js-hover-target" required></textarea>
+                                <label for="message" class="form__label">Пожелания по декору и начинке</label>
+                            </div>
+
+                            <button type="submit" class="btn js-magnetic js-hover-target" aria-label="Отправить запрос">Обсудить концепцию</button>
+                        </form>
+                    </div>
+                    
+                    <!-- Инфо & Карта -->
+                    <address class="contact__col contact-info" style="font-style: normal;">
+                        <div class="contact-info__map js-tilt">
+                            <div class="img-placeholder" style="border: none; background-color: #f1eae4;">
+                                <img src="images/img14.jpg" alt="">
+                            </div>
+                        </div>
+                        
+                        <div class="contact-info__row">
+                            <div>
+                                <span class="contact-info__item-title">Связь</span>
+                                <p class="contact-info__item-value"><a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="js-hover-target">@tortipresto.by</a></p>
+                                <p class="contact-info__item-value"><a href="tel:+375291234567" class="js-hover-target">+375 29 123 45 67</a></p>
+                            </div>
+                            <div>
+                                <span class="contact-info__item-title">Шоу-рум</span>
+                                <p class="contact-info__item-value">Минск, ул. Революционная, 12</p>
+                                <p class="contact-info__item-value" style="font-size: 0.75rem; color: var(--color-text-muted);">Визит строго по записи</p>
+                            </div>
+                        </div>
+                    </address>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- MEGA FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__top">
+                <div class="footer__brand">
+                    <a href="#" class="logo js-hover-target" aria-label="PRESTO - На главную">
+                        PRESTO
+                        <span class="logo__subtitle">Торты на заказ</span>
+                    </a>
+                    <p class="footer__text">Создаем премиальные кондитерские изделия ручной работы. Превращаем ваши сладкие мечты в безупречную реальность с 2018 года.</p>
+                    <form class="footer__subscribe" onsubmit="event.preventDefault();">
+                        <input type="email" placeholder="Ваш Email для вдохновения..." class="footer__input" required aria-label="Email для рассылки">
+                        <button type="submit" class="footer__submit js-hover-target" aria-label="Подписаться">Подписаться</button>
+                    </form>
+                </div>
+                <div>
+                    <h3 class="footer__title">Навигация</h3>
+                    <ul class="footer__links">
+                        <li><a href="#about" class="footer__link js-hover-target">О бренде</a></li>
+                        <li><a href="#products" class="footer__link js-hover-target">Портфолио тортов</a></li>
+                        <li><a href="#" class="footer__link js-hover-target">Начинки и прайс</a></li>
+                        <li><a href="#faq" class="footer__link js-hover-target">Вопрос - Ответ</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="footer__title">Политика</h3>
+                    <ul class="footer__links">
+                        <li><a href="#" class="footer__link js-hover-target">Публичная оферта</a></li>
+                        <li><a href="#" class="footer__link js-hover-target">Политика конфиденциальности</a></li>
+                        <li><a href="#" class="footer__link js-hover-target">Условия доставки</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p>© <time datetime="2026">2026</time> PRESTO BAKERY. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- СТИЛЬНЫЙ МИКРО-ВИДЖЕТ ЗВУКОВОЙ АТМОСФЕРЫ -->
+    <div class="audio-widget js-audio-widget" style="display: none;">
+        <!-- Оставлен скрытым для чистоты кода, логика плеера в скриптах ниже закомментирована, если понадобится -->
+    </div>
+
+    <!-- Скрипты взаимодействия -->
+    <script src="main.js"></script>
+       
+    
+</body>
+</html>
