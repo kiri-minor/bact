@@ -31,4 +31,4 @@
 ### 1. Клонирование
 ```bash
 git clone https://github.com/kiri-minor/bact.git
-cd Presto
+cd bact
